@@ -280,18 +280,33 @@ export const profile: Profile = {
     // Industry
     {
       category: "industry",
+      organization: "changuí.tech",
+      role: "Co-Founder & AI Software Engineer",
+      start_date: "2026-07",
+      end_date: "present",
+      location: "Buenos Aires, Argentina",
+      highlights: [
+        "Venture co-founded with two other computer engineers: websites, online stores, and custom systems for small and medium businesses and entrepreneurs.",
+        "In-house product: Alquia (alquia.com.ar), an AI-based rental management platform: payment tracking, automatic installment generation, tenant reminders, a tenant portal for uploading receipts, and ICL/IPC rent adjustments. Includes rent price prediction based on the property's location and features, and automatic reading of PDF contracts.",
+        "Development through Spec-Driven Development with Claude Code, plus Grok Bot for orchestration.",
+        "Stack: Railway, Neon, Cloudflare, Claude API, OpenAI API, Next.js, Python, Spring Boot, Spring Batch, PostgreSQL, MongoDB, GitHub and GitHub Actions.",
+      ],
+    },
+    {
+      category: "industry",
       organization: "Accenture",
       role: "Senior Full-Stack AI Developer",
       start_date: "2025-05",
       end_date: "present",
       location: "Buenos Aires, Argentina",
       highlights: [
-        "LLM-based multi-agent systems (LangGraph, FastAPI, Azure OpenAI, Elasticsearch) for automated code migration between languages, data-quality testing, and AI-assisted accounting reconciliation.",
+        "LLM-based multi-agent systems (LangGraph, FastAPI, Azure OpenAI, Elasticsearch) for automated code migration between languages, data-quality testing, and AI-assisted accounting reconciliation. For code migration, a RAG pipeline: user-provided code is split into chunks, indexed with Azure OpenAI embeddings in vector databases (FAISS and Elasticsearch), and retrieved as context for the migration.",
         "Dynamic social-network analysis platform combining a Neo4j knowledge graph and LLMs, including community detection of messages and users. Spring Boot batch classification pipeline and a LangGraph conversational agent exposed through a Next.js chat interface, plus an MCP (Model Context Protocol) server exposing the Neo4j graph as agent-consumable tools.",
         "Real-time computer vision systems (YOLO, OpenCV, TensorFlow) for vehicle detection, customer profiling, and dataset preparation for gas-station clients.",
-        "Full-stack development with Next.js/React and enterprise Angular applications, deployed with Docker and Azure Pipelines.",
+        "Full-stack development with Next.js/React and enterprise Angular applications, deployed with Docker and Azure Pipelines, with Git version control on Azure DevOps.",
         "Research on Small Language Models (SLMs).",
         "Development of agents for automating the Software Development Life Cycle (SDLC) through Spec-Driven Development.",
+        "Development through Spec-Driven Development with Claude Code and GitHub Copilot.",
         "CCTV camera-movement detection with computer vision: siamese neural networks (TensorFlow) comparing the current scene against a reference to detect angle changes, defocus, or scene changes while tolerating minor variations.",
   ],
     },
@@ -306,6 +321,7 @@ export const profile: Profile = {
         "Web scraping scripts with Python and Selenium, hosted on AWS Linux EC2 instances.",
         "YOLO training to identify basketball players in match videos from a European league, with a SQL database on Supabase fed by a handcrafted scraper of the FIBA website.",
         "Napari plugins (GUIs) combined with scikit-learn decision-tree classifiers to extract information from laser-spot images provided by the client.",
+        "Version control with GitHub.",
       ],
     },
     {
@@ -318,7 +334,7 @@ export const profile: Profile = {
       highlights: [
         "Threat Intelligence back-end developer, working under Agile methodologies (Scrum).",
         "Developed Codex Gigas (a malware \"DNA\" profiling search engine) and ImageSimilarity (an SSIM-based image-grouping tool), plus ThreatConnect apps.",
-        "Built with Python, Docker, MongoDB, and SQL.",
+        "Built with Python, Docker, MongoDB, SQL, and GitHub.",
       ],
     },
     {
@@ -329,7 +345,7 @@ export const profile: Profile = {
       end_date: "2021-06",
       location: "Buenos Aires, Argentina",
       highlights: [
-        "Offensive/defensive security and threat-intelligence fundamentals.",
+        "Offensive/defensive security and threat-intelligence fundamentals. Version control with GitHub.",
       ],
     },
   ],
